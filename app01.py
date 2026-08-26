@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 ## Connection with the LLM
-id_model = "llama-3.3-70b-versatile"
+id_model = "openai/gpt-oss-120b"
 llm = ChatGroq(
     model=id_model,
     temperature=0.7,
